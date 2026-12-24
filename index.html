@@ -33,7 +33,10 @@
   .stat span{color:var(--muted);font-size:.88rem}
   .term{margin-top:26px;background:rgba(8,12,20,.88);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;color:#a7f3d0;max-width:560px;backdrop-filter:blur(6px)}
   .term .dim{color:#64748b}
-  @media(max-width:760px){header::before{background-position:72% center}header::after{background:linear-gradient(90deg,rgba(6,10,18,.94),rgba(6,10,18,.72)),linear-gradient(0deg,var(--bg),transparent 30%)}}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+  .hero-img{width:100%;border-radius:22px;border:1px solid rgba(45,212,191,.45);box-shadow:0 24px 70px rgba(0,0,0,.65),0 0 44px rgba(45,212,191,.18);display:block}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-img{max-width:520px}}
+  @media(max-width:760px){header::before{background-position:72% center;opacity:.35}header::after{background:linear-gradient(90deg,rgba(6,10,18,.94),rgba(6,10,18,.72)),linear-gradient(0deg,var(--bg),transparent 30%)}}
   .tag{display:inline-block;border:1px solid var(--line);background:var(--panel);color:var(--accent);border-radius:999px;padding:5px 14px;font-size:.85rem;margin-bottom:20px}
   h1{font-size:clamp(2.3rem,6vw,3.6rem);line-height:1.12;letter-spacing:-.5px}
   h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -85,7 +88,8 @@
 </nav>
 
 <header>
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div>
     <div class="tag">Chennai, India · Open to entry-level pentesting roles</div>
     <h1>Hi, I'm Yugendran.<br>I test <span class="grad">web apps &amp; APIs</span> for a living-in-progress.</h1>
     <p class="sub">Aspiring penetration tester pursuing an MCA in Cyber Security at Manipal University Jaipur and the ADCD v4 at RedTeam Hacker Academy — with a background in law and criminology that most testers don't have.</p>
@@ -102,6 +106,8 @@
       <div class="stat"><b>3</b><span>internships</span></div>
       <div class="stat"><b>OWASP</b><span>Top 10 + API Top 10 testing</span></div>
     </div>
+    </div>
+    <div><img class="hero-img" src="hero.jpg" alt="Yugendran overlooking a city skyline at night"></div>
   </div>
 </header>
 
